@@ -1,1 +1,1 @@
-- Remove GT5 Support/Requirement
+- Remove GT5 + IC2 Support/Requirement
